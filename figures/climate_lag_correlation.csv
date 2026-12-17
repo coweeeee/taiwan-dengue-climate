@@ -1,0 +1,21 @@
+variable,lag_months,spearman_r,n_months
+Mean temperature,0,0.05,324
+Mean temperature,1,0.26,323
+Mean temperature,2,0.37,322
+Mean temperature,3,0.38,321
+Mean temperature,4,0.27,320
+Minimum temperature,0,0.1,324
+Minimum temperature,1,0.3,323
+Minimum temperature,2,0.41,322
+Minimum temperature,3,0.4,321
+Minimum temperature,4,0.28,320
+Rainfall,0,0.09,324
+Rainfall,1,0.24,323
+Rainfall,2,0.38,322
+Rainfall,3,0.38,321
+Rainfall,4,0.3,320
+Humidity,0,0.28,324
+Humidity,1,0.39,323
+Humidity,2,0.45,322
+Humidity,3,0.38,321
+Humidity,4,0.23,320
